@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.idea
+data
+.codegraph/
+.claude/
+.code-review-graph/
+pnpm-lock.yaml
+package-lock.json
+pnpm-workspace.yaml

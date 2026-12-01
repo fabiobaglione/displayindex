@@ -1,0 +1,42 @@
+{
+  "name": "displayindex",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Monitor price finder: monitor.deals catalog with live, cached EUR prices from Italian retailers.",
+  "license": "MIT",
+  "author": "Fabio Baglione",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fabiobaglione/displayindex.git"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "start": "NODE_ENV=production node server.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs",
+    "verify": "npm run lint && npm run build"
+  },
+  "dependencies": {
+    "@codeui/solid": "^0.4.0",
+    "@solidjs/web": "^2",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "solid-js": "^2",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "^3",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
